@@ -1,10 +1,10 @@
 {
-  "version": "1.6.7",
-  "download_url": "https://github.com/worktimehr/WorkTimeHR-Updates/releases/download/v1.6.7/WorkTimeHR_Setup_1.6.7.exe",
-  "sha256": "2f4f1e198e8498046a308d5c29855a0f8d184bd7b1a0292663a45f1f21dbe607",
-  "notes": "WorkTime HR 1.6.7",
+  "version": "1.8.1",
+  "download_url": "https://github.com/worktimehr/WorkTimeHR-Updates/releases/download/v1.8.1/WorkTimeHR_Setup_1.8.1.exe",
+  "sha256": "7b3a48b9de0fb113ddcfba3cba4a0f6584a05de48655b054a1762296a7832cb4",
+  "notes": "WorkTime HR 1.8.1",
   "min_version": "",
-  "issued": "2026-11-30T14:21:21Z",
-  "sig": "tz7KO-HbvHlMcGtwps1WZyJ7LebY0-mFQs98hONpAyVUHffE8hJb3a-2uw46VdPSdvRiYS5cNY3Qc4ctClI3dc_875WbyjTlXdDu6O20585X7Q4FYgV9LxmPty-JkZQC-IXLQ_MtMOgFFNDuLKcwjleOPfSpxjZc-WOstHVkwBMUJGjn0kOhjDIhgQlU_u1xCMNopD-FJIrakEnbhCObxz3rDizojgaDxk6C-2cEgfOuXfCJL-HFeYC47xlp-HfPybWKHSu1tqixegyW-J8PO0KRUYVBeBp_2_LQ9gkeKKDtyJIPaN_Cp2M2h7p-ZLBbafUefI7V3qYNhkQ0v5C-mw",
-  "sig2": "IFCY2vImE9NuFtNz5BQ1vJr2UuLA1MEwnQ3jwDc3SdJ_OrAk_8iUQzcuhOZfsC7FZhTWSzVN8pa3nnYq-n8ewyEigtcxcyTBbQqL8m5po0W6LCWHmChBoejzL6qaTHnZj3_ebtW056CheEdnDfakEfUeTM1snikhwxbHmkrygHqwvq-_YrshUPiGcnTB23oNHRSymwjgECGmXH9eMBz5s1uPr9FofZyEOGspJI5ZqPf7NpvcPh73ch6ZQ3xKUEKz0DnHS3tEK2d9NIaczlD-XG_9zH9RN9fZvRHMwMOa_Ah_YrtBqGrfp_q6etjbok0cG1pZLh66mNejhGVihMX0LA"
+  "issued": "2026-12-01T12:14:05Z",
+  "sig": "2NvXHjvfNaKjk8jae_dsbR4OpuFENDbi1mK3XjRXYn-A0gho6s1zZ5UT7ikfdo2mr2Xb0kBNt1acRsuLiIOLl-xKx-Zo1FbhDKx5U1Lj1_outv23Dr6Se6Uy5uW-kjcu6tv-6dg9MvrSD-KAlrQitWZTmHIEYKsz3dcn9hxtlfIAJttkbkXRAsDJG8zNpbr4116Z4juxYwVvYxbLnRkI4F1YX6v8YClDPPZmyQ2v48Wu9cWsbxyAhiE07RHQiCkajgm1Bb45dH7GIY2RXV4eBj6VovnSEOVLv8qjfFz92hMCZDY5-2-f23zrH92tBU36SB1Hmt4TBGivErukoKudVw",
+  "sig2": "FQmON5Rni8jzbhmvPg2pQlsQ0pbJ1JkUDl2fj13vVedKTx59KpUPFAzjhS5FDatfyhfuK4rBI5cPmTL38-MEUN7GyqXUeehrf94QRNSYWGMvHLwaLCE4O-bdlhrS4DvPTM2BnX4j_sU2DA2Jnyc-JKFUUleaWErGQr2rssOfSAO2qUN1SEgxOna3-Ooyy43Qi7oxKCSvAaAsidWDEPusqYLb1QuidB7tGKr4wFXn-6BZXoTUymYpUTdaqRv92RL3zKzrJlDicFK0FkG-U9rk6h2gZXBV97o13pyH5fL-5dEeHnxpZJcCcRDpZQ0sfC-saP_5paC-KFRyes9TBWV_KQ"
 }
