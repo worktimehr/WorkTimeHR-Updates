@@ -1,10 +1,10 @@
 {
-  "version": "1.8.1",
-  "download_url": "https://github.com/worktimehr/WorkTimeHR-Updates/releases/download/v1.8.1/WorkTimeHR_Setup_1.8.1.exe",
-  "sha256": "7b3a48b9de0fb113ddcfba3cba4a0f6584a05de48655b054a1762296a7832cb4",
-  "notes": "WorkTime HR 1.8.1",
+  "version": "1.9.4",
+  "download_url": "https://github.com/worktimehr/WorkTimeHR-Updates/releases/download/v1.9.4/WorkTimeHR_Setup_1.9.4.exe",
+  "sha256": "e3114ec479ad9366e1220f700e206473e3d74c6d71865e7a1c710649494fb1ed",
+  "notes": "WorkTime HR 1.9.4",
   "min_version": "",
-  "issued": "2026-12-01T12:14:05Z",
-  "sig": "2NvXHjvfNaKjk8jae_dsbR4OpuFENDbi1mK3XjRXYn-A0gho6s1zZ5UT7ikfdo2mr2Xb0kBNt1acRsuLiIOLl-xKx-Zo1FbhDKx5U1Lj1_outv23Dr6Se6Uy5uW-kjcu6tv-6dg9MvrSD-KAlrQitWZTmHIEYKsz3dcn9hxtlfIAJttkbkXRAsDJG8zNpbr4116Z4juxYwVvYxbLnRkI4F1YX6v8YClDPPZmyQ2v48Wu9cWsbxyAhiE07RHQiCkajgm1Bb45dH7GIY2RXV4eBj6VovnSEOVLv8qjfFz92hMCZDY5-2-f23zrH92tBU36SB1Hmt4TBGivErukoKudVw",
-  "sig2": "FQmON5Rni8jzbhmvPg2pQlsQ0pbJ1JkUDl2fj13vVedKTx59KpUPFAzjhS5FDatfyhfuK4rBI5cPmTL38-MEUN7GyqXUeehrf94QRNSYWGMvHLwaLCE4O-bdlhrS4DvPTM2BnX4j_sU2DA2Jnyc-JKFUUleaWErGQr2rssOfSAO2qUN1SEgxOna3-Ooyy43Qi7oxKCSvAaAsidWDEPusqYLb1QuidB7tGKr4wFXn-6BZXoTUymYpUTdaqRv92RL3zKzrJlDicFK0FkG-U9rk6h2gZXBV97o13pyH5fL-5dEeHnxpZJcCcRDpZQ0sfC-saP_5paC-KFRyes9TBWV_KQ"
+  "issued": "2026-12-05T13:47:01Z",
+  "sig": "1UjNJ9nGXgBPNInp8McAibEi2Wixljnj3kSq6R7mysjwM8coggWpanpiO07ihpW2vDGnE-_ZXZIRB1XVMma34l_gN9XpE9Ib8ewV5loabUqUFGvpITbNXOq202qfwCMPKcp47gSw0NtQiUMckfvVHFtjD3N8Ve3IJinU584274yx70eaI1fGG7dgV86kLWA-WcK3kbWyZGXXxpQUrfmCjwgRTYKZJEZpE1EX0PsOvDXeDWPGVKqttXaASs1Z5Ys5ZLaWxtKi0K8j194tVtst7guueEzpg8L5wZ8T94DnDVFJWNiupCaNpGSULJC8g73c2noKxBMbDxgpSCAODgzLtg",
+  "sig2": "2KU-BaXps-rglmm6AqD2SyH720ra4opmdjaLCd0fi0SRm2cD4VnV-UIJw6kHbExGynmWR1UUpMUwx-N6PODlKVEsGIX-4QPB8GU3GG01pDenWVAuCXYH_Npxyp9s5Cdld36R0MkE8QnCmINRIw0FarM_tnaSVQR48ObbGEabOxdC78yHHMD-qTOWtf82_yrZ0TQb5nWK4OEQLi-iir_UE3Z0OGhCSprUr8bDaBVP8YYDOJ94U6k7nTM3QIqoTqvZQgVBQ6J31cUdySwxtVXdbMFsmk1MpldyMgrG48IY-TIk1W3A8nT17jWc5GA4y46fqW_5O10FyY5Ju-gw2fD8Qw"
 }
